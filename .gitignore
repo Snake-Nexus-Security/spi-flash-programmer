@@ -1,0 +1,26 @@
+# PlatformIO and compiler output
+.pio/
+build/
+*.elf
+*.map
+*.o
+*.hex
+*.bin
+*.img
+# Private acquired data and device dumps
+dumps/
+dump/
+backups/
+*.dump
+*.rom
+*.raw
+*.bak
+*.backup
+*.key
+*.pem
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+__pycache__/
